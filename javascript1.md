@@ -1,1 +1,1 @@
-<IMG SRC=/ onmouseover="alert(String.fromCharCode(88,83,83))"></img>
+<IMG SRC=/ onmouseover=alert(1)></img>
