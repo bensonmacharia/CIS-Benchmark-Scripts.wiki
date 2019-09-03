@@ -1,1 +1,1 @@
-[XSS](<h1 onmouseover=alert(1);>1</h1>)
+[XSS](<div onmouseover="alert(1)"></div>)
