@@ -1,1 +1,1 @@
-[XSS](javascript%3Aalert(1);)
+[XSS](onMouseOver=javascript%3Aalert(1);)
