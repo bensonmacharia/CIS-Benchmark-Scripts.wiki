@@ -1,1 +1,0 @@
-[XSS](javascript%3Aalert(1);)
