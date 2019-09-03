@@ -1,1 +1,1 @@
-[XSS](<h1>one</h1>)
+[XSS](<script><h1>one</h1>alert(1);</script>)
