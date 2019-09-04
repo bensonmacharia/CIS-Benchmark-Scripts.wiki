@@ -1,1 +1,1 @@
-<img src="javascript:alert(1);" onerrorr=alert(1);/>
+<img src="" onerrorr=alert(1);/>
