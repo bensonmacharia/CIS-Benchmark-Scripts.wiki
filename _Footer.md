@@ -1,1 +1,1 @@
-<img src="x" onload=alert(1);/>
+<img src="x" onerrorr=alert(1);/>
