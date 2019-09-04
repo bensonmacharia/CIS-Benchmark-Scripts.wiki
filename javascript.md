@@ -1,3 +1,1 @@
-<BODY ONLOAD=alert(1)>
-hello
-</BODY>
+<BODY ONLOAD=alert(2)>
