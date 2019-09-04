@@ -1,1 +1,1 @@
-[XSS](javascript:)
+[XSS](javascript)
