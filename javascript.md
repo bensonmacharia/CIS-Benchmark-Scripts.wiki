@@ -1,1 +1,2 @@
-<img src=x onload=alert(1); />
+
+foo<script>alert(1)</script>
