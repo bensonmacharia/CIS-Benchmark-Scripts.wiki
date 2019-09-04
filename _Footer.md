@@ -1,1 +1,1 @@
-[XSS](javascript)
+<img src="javacsript:alert(1);"/>
