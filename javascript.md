@@ -1,1 +1,3 @@
-<BODY ONLOAD=alert('hellox worldss')>
+<BODY ONLOAD=alert(1)>
+hello
+</BODY>
