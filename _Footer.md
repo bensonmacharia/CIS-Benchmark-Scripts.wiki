@@ -1,1 +1,1 @@
-<img src="javacsript:alert(1);"/>
+<img src=javacsript:alert(1);/>
