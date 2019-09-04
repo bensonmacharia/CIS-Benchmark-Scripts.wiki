@@ -1,1 +1,2 @@
-[XSS](javascript:onload=alert(1);)
+
+<a href="javascript%3Aalert(1);">XSS</a>
