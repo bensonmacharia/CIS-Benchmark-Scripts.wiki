@@ -1,1 +1,1 @@
-![XSS](javascript:alert(1);)
+[XSS](`<script>alert(1);</script>`)
